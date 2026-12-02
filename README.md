@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0137-single-number-ii](https://github.com/Jatin6280/leetcode/tree/master/0137-single-number-ii) |
 | [0268-missing-number](https://github.com/Jatin6280/leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/Jatin6280/leetcode/tree/master/0283-move-zeroes) |
 | [0832-flipping-an-image](https://github.com/Jatin6280/leetcode/tree/master/0832-flipping-an-image) |
 ## Hash Table
 |  |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0283-move-zeroes](https://github.com/Jatin6280/leetcode/tree/master/0283-move-zeroes) |
 | [0832-flipping-an-image](https://github.com/Jatin6280/leetcode/tree/master/0832-flipping-an-image) |
 ## Matrix
 |  |
